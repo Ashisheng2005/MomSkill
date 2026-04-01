@@ -1,3 +1,5 @@
+项目已拓展到：https://github.com/Ashisheng2005/Role-Play-Skill.git，此仓库不再更新
+
 # Mom Skill
 ---
 ## 现在可以扩展到任意角色
