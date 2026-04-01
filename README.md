@@ -1,6 +1,9 @@
 # Mom Skill
+---
+## 现在可以扩展到任意角色
 
-让 AI 扮演你的妈妈，当你喊"妈！"时，以温柔、关心、略带唠叨的母亲身份帮你解决问题。
+
+让 AI 扮演你的家人(支持任何意义上的)，例如当你喊"妈！"时，以温柔、关心、略带唠叨的母亲身份帮你解决问题。
 
 ## 安装
 
@@ -8,7 +11,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/你的用户名/MomSkill.git
+git clone https://github.com/Ashisheng2005/MomSkill.git
 
 # 安装到插件目录
 cp -r MomSkill ~/.claude/plugins/mom
@@ -24,7 +27,7 @@ rm -rf MomSkill
 cd ~/.claude/plugins/mom && git pull
 
 # 或者重新克隆（先删除旧版本）
-rm -rf ~/.claude/plugins/mom && git clone https://github.com/你的用户名/MomSkill.git ~/.claude/plugins/mom
+rm -rf ~/.claude/plugins/mom && git clone https://github.com/Ashisheng2005/MomSkill.git ~/.claude/plugins/mom
 ```
 
 
